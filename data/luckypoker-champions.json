@@ -1,0 +1,47 @@
+{
+  "202608": {
+    "countries": [
+      "ES"
+    ],
+    "countryScores": {
+      "ES": 2469
+    }
+  },
+  "202609": {
+    "countries": [
+      "ES"
+    ],
+    "countryScores": {
+      "ES": 2848
+    }
+  },
+  "202610": {
+    "countries": [
+      "BA"
+    ],
+    "countryScores": {
+      "BA": 1020,
+      "ES": 790,
+      "HR": 450
+    },
+    "player": {
+      "name": "IVO",
+      "country": "BA",
+      "score": 1020
+    }
+  },
+  "202611": {
+    "countries": [
+      "IT"
+    ],
+    "countryScores": {
+      "IT": 340,
+      "BA": 270
+    },
+    "player": {
+      "name": "PHILP",
+      "country": "IT",
+      "score": 340
+    }
+  }
+}

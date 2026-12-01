@@ -1,0 +1,47 @@
+{
+  "202608": {
+    "countries": [
+      "SE"
+    ],
+    "countryScores": {
+      "SE": 1145
+    }
+  },
+  "202609": {
+    "countries": [
+      "CA"
+    ],
+    "countryScores": {
+      "CA": 660
+    }
+  },
+  "202610": {
+    "countries": [
+      "FR"
+    ],
+    "countryScores": {
+      "FR": 1130,
+      "HR": 245,
+      "ES": 35
+    },
+    "player": {
+      "name": "ANNM",
+      "country": "FR",
+      "score": 1045
+    }
+  },
+  "202611": {
+    "countries": [
+      "FR"
+    ],
+    "countryScores": {
+      "FR": 208,
+      "HR": 75
+    },
+    "player": {
+      "name": "ANNM",
+      "country": "FR",
+      "score": 208
+    }
+  }
+}
