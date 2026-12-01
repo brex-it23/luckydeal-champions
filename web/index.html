@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Deal Games – Mobile Games &amp; Apps</title>
+    <meta name="description" content="Independent mobile games &amp; apps. Made with passion.">
+    <meta name="theme-color" content="#050b22">
+    <meta property="og:title" content="Lucky Deal Games – Mobile Games &amp; Apps">
+    <meta property="og:description" content="Independent mobile games &amp; apps. Made with passion.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://luckydealgames.com/assets/luckydeal-games-social-v2.jpg">
+    <meta property="og:image:secure_url" content="https://luckydealgames.com/assets/luckydeal-games-social-v2.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Lucky Deal Games mobile games and apps: EasyCall, LuckySeven, LuckyBela, Lucky Deal Poker and PinXora at sunset.">
+    <meta property="og:url" content="https://luckydealgames.com/">
+    <meta property="og:site_name" content="Lucky Deal Games">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lucky Deal Games – Mobile Games &amp; Apps">
+    <meta name="twitter:description" content="Independent mobile games &amp; apps. Made with passion.">
+    <meta name="twitter:image" content="https://luckydealgames.com/assets/luckydeal-games-social-v2.jpg">
+    <meta name="twitter:image:alt" content="Lucky Deal Games mobile games and apps at sunset.">
+    <link rel="canonical" href="https://luckydealgames.com/">
+    <style>
+        :root {
+            --gold: #e2b93f;
+            --gold-light: #ffe792;
+            --gold-dark: #a87a10;
+            --green: #00e676;
+            --blue: #38bdf8;
+            --dark-bg: #030718;
+            --card-bg: rgba(7, 17, 51, 0.9);
+            --card-border: rgba(226, 185, 63, 0.28);
+            --text-main: #ffffff;
+            --text-soft: #f0dfb0;
+            --text-muted: #a8a08f;
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background:
+                radial-gradient(circle at 16% 0%, rgba(33,82,181,0.34), transparent 34%),
+                radial-gradient(circle at 86% 12%, rgba(226,185,63,0.12), transparent 28%),
+                radial-gradient(circle at bottom, rgba(14,55,139,0.22), transparent 36%),
+                var(--dark-bg);
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+        .container { max-width: 1160px; margin: 0 auto; padding: 0 22px; }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(3,7,24,0.86);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .nav {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 950;
+            letter-spacing: -0.5px;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            text-shadow: 0 0 18px rgba(255,215,0,0.35);
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            font-weight: 800;
+        }
+
+        .nav-links a { text-decoration: none; transition: color 0.22s ease; }
+        .nav-links a:hover { color: var(--gold-light); }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.02fr 0.98fr;
+            gap: 46px;
+            align-items: center;
+            padding: 76px 0 56px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 13px;
+            border: 1px solid rgba(212,175,55,0.28);
+            border-radius: 999px;
+            color: var(--gold-light);
+            background: rgba(212,175,55,0.08);
+            font-size: 0.82rem;
+            font-weight: 900;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .pulse {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--green);
+            box-shadow: 0 0 18px rgba(0,230,118,0.8);
+        }
+
+        h1 {
+            margin: 22px 0 18px;
+            font-size: clamp(3rem, 7vw, 6.2rem);
+            line-height: 0.92;
+            letter-spacing: -4px;
+            font-weight: 950;
+        }
+
+        .gold-text { color: var(--gold-light); text-shadow: 0 0 30px rgba(255,226,122,0.26); }
+        .lead { color: var(--text-soft); font-size: 1.22rem; max-width: 640px; margin: 0 0 28px; }
+
+        .hero-actions, .card-actions, .leaderboard-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+
+        .btn {
+            padding: 15px 23px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 950;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+            font-size: 0.96rem;
+            min-height: 54px;
+            border: 1px solid transparent;
+        }
+
+        .btn:hover { transform: translateY(-3px); }
+        .btn-primary { background: linear-gradient(145deg, #173b86 0%, #0b2053 62%, #071332 100%); color: var(--gold-light); border-color: rgba(226,185,63,0.72); box-shadow: 0 14px 34px rgba(12,54,145,0.34), inset 0 1px rgba(255,255,255,0.08); }
+        .btn-primary:hover { box-shadow: 0 18px 44px rgba(19,72,180,0.42), 0 0 22px rgba(226,185,63,0.15); }
+        .btn-secondary { background: rgba(255,255,255,0.06); color: #fff; border-color: rgba(255,255,255,0.12); }
+        .btn-secondary:hover { border-color: rgba(255,226,122,0.38); box-shadow: 0 12px 28px rgba(0,0,0,0.35); }
+
+        .media-wrap {
+            position: relative;
+            min-height: 590px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .glow-ring {
+            position: absolute;
+            width: 470px;
+            height: 470px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(212,175,55,0.20), transparent 68%);
+            filter: blur(14px);
+        }
+
+        .phone {
+            position: relative;
+            width: min(335px, 82vw);
+            aspect-ratio: 9 / 18.5;
+            border-radius: 42px;
+            padding: 13px;
+            background: linear-gradient(145deg, #2b2b2b, #050505 52%, #36311f);
+            border: 1px solid rgba(255,255,255,0.14);
+            box-shadow: 0 40px 90px rgba(0,0,0,0.62), 0 0 70px rgba(212,175,55,0.13);
+            transform: rotate(2deg);
+        }
+
+        .phone video, .phone img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            border-radius: 31px;
+            border: 1px solid rgba(255,255,255,0.09);
+            background: #000;
+        }
+
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin: 16px 0 0;
+            max-width: 720px;
+        }
+
+        .trust-item {
+            padding: 13px 14px;
+            border-radius: 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 750;
+        }
+
+        .country-cup {
+            position: relative;
+            padding-top: 72px;
+        }
+
+        .country-cup::before {
+            content: "";
+            position: absolute;
+            inset: 12px 10% auto;
+            height: 260px;
+            background: radial-gradient(circle, rgba(47, 102, 228, 0.16), transparent 68%);
+            pointer-events: none;
+        }
+
+        .country-cup-heading {
+            position: relative;
+            max-width: 760px;
+            margin: 0 auto 32px;
+            text-align: center;
+        }
+
+        .country-cup-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 8px 15px;
+            border: 1px solid rgba(255, 226, 122, 0.34);
+            border-radius: 999px;
+            background: rgba(212, 175, 55, 0.08);
+            color: var(--gold-light);
+            font-size: 0.82rem;
+            font-weight: 950;
+            letter-spacing: 0.1em;
+        }
+
+        .country-cup-heading h2 {
+            margin: 16px 0 10px;
+            font-size: clamp(2.45rem, 5vw, 4.6rem);
+            line-height: 0.94;
+            letter-spacing: -2.5px;
+        }
+
+        .country-cup-heading p {
+            margin: 0;
+            color: var(--text-soft);
+            font-size: clamp(1rem, 2vw, 1.18rem);
+        }
+
+        .country-cup-heading .crown-tagline {
+            margin-top: 8px;
+            color: var(--gold-light);
+            font-size: 0.92rem;
+            font-weight: 700;
+        }
+
+        .leaderboard-preview-grid {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+            align-items: stretch;
+        }
+
+        .leaderboard-preview {
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            padding: 22px;
+            border-radius: 24px;
+            background: linear-gradient(180deg, rgba(25,62,139,0.22), rgba(5,13,39,0.84)), rgba(3,8,25,0.94);
+            border: 1px solid rgba(212,175,55,0.28);
+            box-shadow: 0 20px 54px rgba(0,0,0,0.34), 0 0 34px rgba(212,175,55,0.08);
+        }
+
+        .leaderboard-kicker {
+            display: flex;
+            justify-content: space-between;
+            gap: 14px;
+            color: var(--gold-light);
+            font-size: 0.76rem;
+            font-weight: 950;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .leaderboard-preview h2,
+        .leaderboard-panel h2,
+        .countries-panel h3 {
+            margin: 10px 0 14px;
+            line-height: 1;
+            letter-spacing: -1px;
+        }
+
+        .leaderboard-preview h2 { font-size: clamp(1.65rem, 3vw, 2.35rem); }
+
+        .last-month-champion {
+            position: relative;
+            overflow: hidden;
+            margin: 16px 0 0;
+            padding: 11px 13px;
+            border: 1px solid rgba(255, 226, 122, 0.18);
+            border-radius: 17px;
+            background: linear-gradient(110deg, rgba(212, 175, 55, 0.075), rgba(24, 61, 137, 0.11));
+        }
+
+        .last-month-champion[hidden] { display: none; }
+
+        .champion-label {
+            color: var(--gold-light);
+            font-size: 0.66rem;
+            font-weight: 950;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        .champion-country {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 7px;
+            color: #fff;
+            font-size: 0.98rem;
+            font-weight: 950;
+        }
+
+        .champion-flag {
+            min-width: 46px;
+            font-size: 1.7rem;
+            line-height: 1;
+            filter: drop-shadow(0 5px 9px rgba(0,0,0,0.3));
+        }
+
+        .champion-month {
+            margin: 6px 0 0;
+            color: var(--text-muted);
+            font-size: 0.76rem;
+            font-weight: 800;
+            text-align: center;
+        }
+
+        .index-crown-summary {
+            min-height: 78px;
+            display: flex;
+            align-items: center;
+            margin: 16px 0 0;
+            padding: 15px 18px;
+            border: 1px solid rgba(255, 226, 122, 0.18);
+            border-radius: 17px;
+            background: linear-gradient(110deg, rgba(212, 175, 55, 0.075), rgba(24, 61, 137, 0.11));
+        }
+        .index-crown-rows { width: 100%; display: grid; gap: 8px; }
+        .index-crown-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .index-crown-country { display: flex; align-items: center; gap: 10px; color: #fff; font-size: 1rem; font-weight: 950; }
+        .index-crown-country [aria-hidden="true"] { font-size: 1.25rem; }
+        .index-crown-count { color: var(--gold-light); font-size: 1rem; font-weight: 950; white-space: nowrap; }
+        .index-crowns-empty { width: 100%; color: var(--text-muted); font-size: 0.88rem; text-align: center; }
+
+        .leaderboard-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+
+        .leaderboard-row {
+            display: grid;
+            grid-template-columns: 42px 1fr auto;
+            align-items: center;
+            gap: 12px;
+            min-height: 46px;
+            padding: 10px 12px;
+            border-radius: 16px;
+            background: rgba(255,255,255,0.055);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .leaderboard-row.reward-zone {
+            border-color: rgba(255,226,122,0.22);
+            background: linear-gradient(90deg, rgba(212,175,55,0.13), rgba(255,255,255,0.045));
+        }
+
+        .leaderboard-row.country-champion {
+            min-height: 70px;
+            border-color: rgba(255, 226, 122, 0.52);
+            background: radial-gradient(circle at 22% 50%, rgba(255, 210, 77, 0.22), transparent 42%),
+                linear-gradient(100deg, rgba(212,175,55,0.18), rgba(255,255,255,0.045));
+            box-shadow: inset 0 0 24px rgba(255, 214, 89, 0.07), 0 8px 24px rgba(0,0,0,0.22);
+        }
+
+        .country-champion .leaderboard-rank {
+            background: linear-gradient(145deg, #ffe67d, #b88812);
+            color: #171006;
+            box-shadow: 0 0 18px rgba(255, 216, 82, 0.26);
+        }
+
+        .country-champion .leaderboard-flag { font-size: 1.5rem; }
+        .country-champion .leaderboard-name { font-size: 1.08rem; }
+        .country-champion .leaderboard-score { font-size: 1.05rem; }
+
+        .leaderboard-row.country-placeholder {
+            border-style: dashed;
+            opacity: 0.62;
+        }
+
+        .country-placeholder .leaderboard-player {
+            color: var(--text-muted);
+            font-weight: 750;
+        }
+
+        .leaderboard-rank {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(212,175,55,0.14);
+            color: var(--gold-light);
+            font-weight: 950;
+            font-size: 0.88rem;
+        }
+
+        .leaderboard-player {
+            min-width: 0;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            color: #fff;
+            font-weight: 950;
+        }
+
+        .leaderboard-name {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .leaderboard-flag {
+            width: 25px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            flex: 0 0 25px;
+        }
+
+        .leaderboard-score {
+            color: var(--gold-light);
+            font-weight: 950;
+            white-space: nowrap;
+        }
+
+        .leaderboard-meta {
+            color: var(--text-muted);
+            font-size: 0.86rem;
+            margin: 14px 0 0;
+        }
+
+        .leaderboard-preview .leaderboard-actions { margin-top: auto; padding-top: 14px; }
+
+        .leaderboard-empty,
+        .leaderboard-error {
+            padding: 16px;
+            border-radius: 16px;
+            color: var(--text-muted);
+            background: rgba(255,255,255,0.045);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .leaderboard-error { color: #ffd0b8; border-color: rgba(255,130,90,0.22); }
+
+        .leaderboard-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.55fr);
+            gap: 22px;
+            align-items: start;
+        }
+
+        .leaderboard-panel,
+        .countries-panel {
+            padding: 28px;
+            border-radius: 28px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.28);
+        }
+
+        .leaderboard-panel h2 { font-size: clamp(2rem, 4vw, 3.2rem); }
+        .countries-panel h3 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+        .countries-list { display: grid; gap: 12px; margin: 18px 0 0; padding: 0; list-style: none; }
+        .country-row { display: flex; justify-content: space-between; gap: 12px; padding: 13px 14px; border-radius: 16px; background: rgba(255,255,255,0.055); border: 1px solid rgba(255,255,255,0.08); }
+        .country-name { color: #fff; font-weight: 900; }
+        .country-count { color: var(--gold-light); font-weight: 950; }
+        .reward-note { color: var(--gold-light); font-weight: 850; }
+
+        section { padding: 54px 0; }
+        .section-title { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1; letter-spacing: -1.7px; margin: 0 0 14px; }
+        .section-subtitle { color: var(--text-muted); max-width: 720px; margin: 0 0 30px; font-size: 1.05rem; }
+
+        .games-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+
+        .game-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 28px;
+            padding: 30px;
+            background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.025)), var(--card-bg);
+            border: 1px solid var(--card-border);
+            min-height: 430px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.28);
+        }
+
+        .game-card:before {
+            content: '';
+            position: absolute;
+            inset: -100px -120px auto auto;
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,226,122,0.18), transparent 68%);
+        }
+
+        .badge {
+            position: relative;
+            display: inline-flex;
+            padding: 7px 11px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 950;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            background: rgba(0,230,118,0.12);
+            color: #93ffc0;
+            border: 1px solid rgba(0,230,118,0.22);
+        }
+
+        .badge.soon { background: rgba(56,189,248,0.12); color: #bcecff; border-color: rgba(56,189,248,0.26); }
+        .game-card h3 { position: relative; font-size: 2.3rem; line-height: 1; margin: 18px 0 12px; letter-spacing: -1.2px; }
+        .game-card p { position: relative; color: var(--text-soft); margin: 0 0 22px; }
+
+        .mini-list {
+            position: relative;
+            display: grid;
+            gap: 9px;
+            color: var(--text-muted);
+            margin: 22px 0 28px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .mini-list li:before { content: '>'; color: var(--gold-light); margin-right: 9px; font-size: 0.72rem; }
+
+        .game-shot {
+            position: relative;
+            margin: 20px 0 26px;
+            height: 520px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 22px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.10);
+            box-shadow: 0 18px 46px rgba(0,0,0,0.34);
+            background: #000;
+        }
+
+        .game-shot img,
+        .game-shot video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
+        .game-shot .poker-card-video { display: none; }
+        .game-shot.bela-shot { background: radial-gradient(circle at top, #142d6c, #030718 72%); }
+        .game-shot.bela-shot img { background: transparent; }
+        .game-brand { display: flex; align-items: center; gap: 14px; position: relative; margin-top: 16px; }
+        .game-brand img { width: 66px; height: 66px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.45), 0 0 18px rgba(226,185,63,.18); }
+        .game-brand h3 { margin: 0; }
+        .coming-label { min-height: 50px; padding: 13px 17px; border-radius: 15px; display: inline-flex; align-items: center; justify-content: center; color: var(--text-muted); border: 1px solid rgba(226,185,63,.24); background: rgba(3,8,25,.62); font-weight: 900; }
+
+        .seven-art { position: relative; margin-top: 18px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; max-width: 330px; }
+        .seven-card { aspect-ratio: 2.3 / 3.2; border-radius: 12px; background: #f5efe2; color: #111; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: 950; box-shadow: 0 12px 24px rgba(0,0,0,0.25); transform: rotate(-3deg); }
+        .seven-card:nth-child(2) { transform: translateY(12px) rotate(4deg); color: #b41324; }
+        .seven-card:nth-child(3) { transform: translateY(-4px) rotate(-2deg); }
+        .seven-card:nth-child(4) { transform: translateY(10px) rotate(5deg); color: #b41324; }
+
+        .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+        .feature { padding: 22px; border-radius: 22px; background: var(--card-bg); border: 1px solid rgba(255,255,255,0.08); min-height: 170px; }
+        .feature-icon { font-size: 1.65rem; margin-bottom: 12px; }
+        .feature h3 { margin: 0 0 8px; font-size: 1.05rem; }
+        .feature p { margin: 0; color: var(--text-muted); font-size: 0.94rem; }
+
+        .faq-section { padding-bottom: 82px; }
+        .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        details { border-radius: 18px; padding: 18px 20px; background: rgba(255,255,255,0.045); border: 1px solid rgba(255,255,255,0.08); }
+        summary { cursor: pointer; font-weight: 950; color: #fff; }
+        details p { color: var(--text-muted); margin: 12px 0 0; }
+
+        .cta-section { padding-top: 18px; }
+        .final-cta {
+            text-align: center;
+            padding: 56px 28px;
+            border-radius: 30px;
+            background: radial-gradient(circle at top, rgba(255,226,122,0.16), transparent 45%), linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.025));
+            border: 1px solid rgba(212,175,55,0.22);
+        }
+
+        .final-cta h2 { margin: 0 0 14px; font-size: clamp(2rem, 4.5vw, 3.7rem); letter-spacing: -2px; line-height: 1; }
+        .final-cta p { color: var(--text-soft); max-width: 680px; margin: 0 auto 26px; }
+        .final-cta .leaderboard-actions { justify-content: center; }
+        .btn-disabled { cursor: default; color: var(--text-muted); border-color: rgba(226,185,63,.24); background: rgba(3,8,25,.62); }
+        .btn-disabled:hover { transform: none; box-shadow: none; }
+
+        footer { padding: 62px 0 92px; border-top: 1px solid rgba(255,255,255,0.06); text-align: center; color: var(--text-muted); }
+        .footer-links { display: flex; justify-content: center; gap: 28px; margin-bottom: 26px; flex-wrap: wrap; }
+        .footer-links a { color: #8e8e8e; text-decoration: none; font-size: 0.92rem; transition: all 0.25s ease; }
+        .footer-links a:hover { color: var(--gold-light); }
+        .copy { font-size: 0.75rem; color: #5d5d5d; letter-spacing: 0.08em; text-transform: uppercase; }
+        @media (max-width: 900px) {
+            .hero, .games-grid, .faq-grid, .leaderboard-grid, .leaderboard-preview-grid { grid-template-columns: 1fr; }
+            .hero { padding-top: 48px; }
+            .hero .media-wrap { display: none; }
+            .game-shot .poker-card-poster { display: block; }
+            .game-shot .poker-card-video { display: block; }
+            .features { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 680px) {
+            .nav { min-height: 66px; }
+            .nav-links { display: none; }
+            h1 { letter-spacing: -2.6px; }
+            .lead { font-size: 1.08rem; }
+            .hero-actions, .card-actions, .leaderboard-actions { flex-direction: column; align-items: stretch; }
+            .btn { width: 100%; }
+            .trust-row, .features { grid-template-columns: 1fr; }
+            .phone { transform: none; }
+            .game-card { padding: 24px; min-height: auto; }
+            .leaderboard-preview, .leaderboard-panel, .countries-panel { padding: 20px; }
+            .leaderboard-row { grid-template-columns: 34px minmax(0, 1fr) auto; gap: 8px; padding: 9px 10px; }
+            .country-cup { padding-top: 52px; }
+            .country-cup-heading { margin-bottom: 24px; }
+            .country-cup-heading h2 { letter-spacing: -1.8px; }
+        }
+
+        /* Compact brand introduction, with no autoplay media. */
+        .hero {grid-template-columns:1fr 1fr;gap:42px;padding:52px 0 40px}
+        .hero h1 {font-size:clamp(2.8rem,5.2vw,4.5rem);line-height:1.04;letter-spacing:-2.6px;margin:20px 0}
+        .hero .eyebrow {font-size:.7rem;letter-spacing:.1em}
+        .hero .lead {font-size:1.05rem;line-height:1.8;max-width:470px;margin-bottom:25px}
+        .hero-actions {gap:10px}.hero-actions .btn {padding:12px 16px;font-size:.85rem}
+        .brand-postcard {margin:0;overflow:hidden;border:1px solid #e2b93f40;border-radius:22px;background:#0b1530;box-shadow:0 20px 55px #0004}
+        .brand-postcard img {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+        .brand-postcard figcaption {padding:13px 18px;font-size:.75rem;color:#b9c4dc;letter-spacing:.03em}
+        .brand-postcard figcaption span {color:#ffe792}
+        .country-cup {padding-top:40px}
+        @media(max-width:900px){.hero{grid-template-columns:1fr;gap:28px;padding:36px 0 28px}.hero h1{font-size:clamp(2.7rem,8vw,4.5rem)}.brand-postcard{max-width:620px;width:100%}.hero .lead{max-width:580px}}
+        @media(max-width:680px){.hero-actions{flex-direction:row}.hero-actions .btn{width:auto;flex:1 1 140px}.brand-postcard{border-radius:16px}.hero{gap:24px}.country-cup{padding-top:30px}}
+        .final-cta .download-grid {display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;gap:18px;max-width:900px;margin:0 auto}
+        .download-game {display:flex;flex-direction:column;gap:10px;min-width:0}
+        .download-game .btn {width:100%;font-size:.83rem;padding:13px 14px}
+        .download-game-bela {padding:16px;border:1px solid rgba(226,185,63,.32);border-radius:18px;background:rgba(226,185,63,.045)}
+        .download-game-bela .btn {border-color:rgba(226,185,63,.5);color:var(--gold-light)}
+        @media(max-width:680px){.final-cta .download-grid{grid-template-columns:1fr;max-width:340px;gap:16px}.download-game-bela{order:-1}}
+        .who-am-i{display:inline-flex;align-items:center;gap:8px;margin-left:auto;flex-shrink:0;min-height:44px;padding:8px 13px;border:1px solid rgba(226,185,63,.4);border-radius:10px;color:var(--gold-light);font-size:.8rem;font-weight:800;text-decoration:none}.who-am-i:hover{background:rgba(226,185,63,.09)}.who-am-i:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px}@media(max-width:400px){.nav{gap:10px}.who-am-i{padding:8px 9px;font-size:.75rem}.logo{font-size:1.1rem}}
+    
+        /* PinXora is a preview, distinct from the three released card games. */
+        .pinxora-coming {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(220px,.7fr);align-items:center;gap:48px;min-height:0;scroll-margin-top:90px;border-color:#389fec66;background:radial-gradient(ellipse at 5% 0%,#14518733,transparent 60%),#081329}
+        .pinxora-coming:before {background:radial-gradient(circle,#38bdf81c,transparent 68%)}
+        .pinxora-coming .game-brand {margin:22px 0 18px}.pinxora-coming .game-brand img{box-shadow:0 8px 22px #0006}
+        .pinxora-coming .pinxora-tagline {color:#8ac6ff;font-weight:750;margin:0 0 15px}
+        .pinxora-coming .mini-list {color:#b5c7de}
+        .pinxora-coming-art {display:block;width:min(100%,270px);margin:auto;border:1px solid #3c6493;border-radius:17px;overflow:hidden;box-shadow:0 18px 40px #0004}
+        .pinxora-coming-art img {display:block;width:100%;height:auto}
+        @media(max-width:680px){.pinxora-coming{grid-template-columns:1fr;gap:27px}.pinxora-coming-art{width:75%;max-width:270px}}
+</style>
+    <link rel="stylesheet" href="assets/luckydeal-champions.css?v=20261201">
+    <script src="assets/luckydeal-archive-loader.js?v=20261201"></script>
+</head>
+
+<body>
+    <header>
+        <div class="container nav">
+            <div class="logo">Lucky Deal Games</div>
+            <a class="who-am-i" href="https://luckydealgames.com/brex/">Who am I? <span aria-hidden="true">↗</span></a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#games">Games</a>
+                <a href="https://luckydealgames.com/easycall/">Easy Call</a>
+                <a href="#leaderboards">Top Scores</a>
+                <a href="#features">Why Play</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container hero">
+            <div>
+                <div class="eyebrow"><span class="pulse"></span> Indie games &amp; everyday apps</div>
+                <h1>A little play.<br><span class="gold-text">A brighter day.</span></h1>
+                <p class="lead">
+                    Independent games and useful little apps, made with heart. Welcome to Lucky Deal.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#games" class="btn btn-primary">Explore the games</a>
+                    <a href="#leaderboards" class="btn btn-secondary">View Country Cup</a>
+                    <a href="https://luckydealgames.com/easycall/" class="btn btn-secondary">Easy Call <span aria-hidden="true">↗</span></a>
+                </div>
+
+            </div>
+            <figure class="brand-postcard">
+                <img src="assets/luckydeal-world.webp" width="1200" height="800" alt="An illustrated town square and palm-lined coast at sunset" fetchpriority="high" decoding="async">
+            </figure>
+        </section>
+
+        <section class="container country-cup" id="leaderboards" aria-labelledby="countryCupTitle">
+            <div class="country-cup-heading">
+                <span class="country-cup-label"><span aria-hidden="true">🌍</span> Monthly Country Cup</span>
+                <h2 id="countryCupTitle">Which country rules the table?</h2>
+                <p>Every score helps your country climb across Lucky Deal Games.</p>
+                <p class="crown-tagline">Win the month. Earn a crown. Build your country’s yearly total.</p>
+            </div>
+
+            <div class="leaderboard-preview-grid">
+            <aside class="leaderboard-preview" aria-label="Lucky Deal Poker monthly Top 3 countries">
+                <div class="leaderboard-kicker">
+                    <span>Monthly Top 3</span>
+                    <span id="leaderboardDailyId">Madrid</span>
+                </div>
+                <h2>Lucky Deal Poker</h2>
+                <ol class="leaderboard-list" id="leaderboardPreviewList">
+                    <li class="leaderboard-empty">Loading country scores...</li>
+                </ol>
+                <p class="leaderboard-meta" id="leaderboardPreviewMeta">Top 3 countries this month. Open Top Scores for the full rankings.</p>
+                <div class="index-crown-summary" data-annual-country-crowns="poker"></div>
+                <div class="leaderboard-actions">
+                    <a href="leaderboard.html" class="btn btn-primary">LuckyPoker Top Scores</a>
+                </div>
+            </aside>
+
+            <aside class="leaderboard-preview" aria-label="LuckySeven monthly Top 3 countries">
+                <div class="leaderboard-kicker">
+                    <span>Monthly Top 3</span>
+                    <span id="challengeDailyId">Madrid</span>
+                </div>
+                <h2>LuckySeven</h2>
+                <ol class="leaderboard-list" id="challengePreviewList">
+                    <li class="leaderboard-empty">Loading country scores...</li>
+                </ol>
+                <p class="leaderboard-meta" id="challengePreviewMeta">Top 3 countries this month. Open Top Scores for Solo, Teams and Challenge.</p>
+                <div class="index-crown-summary" data-annual-country-crowns="luckySeven"></div>
+                <div class="leaderboard-actions">
+                    <a href="luckyseven-leaderboard.html" class="btn btn-primary">LuckySeven Top Scores</a>
+                </div>
+            </aside>
+
+            <aside class="leaderboard-preview" aria-label="LuckyBela monthly Top 3 countries">
+                <div class="leaderboard-kicker">
+                    <span>Monthly Top 3</span>
+                    <span id="belaWeeklyId">Madrid</span>
+                </div>
+                <h2>LuckyBela</h2>
+                <ol class="leaderboard-list" id="belaPreviewList">
+                    <li class="leaderboard-empty">Loading country scores...</li>
+                </ol>
+                <p class="leaderboard-meta" id="belaPreviewMeta">Top 3 countries this month. Open Top Scores for every LuckyBela mode.</p>
+                <div class="index-crown-summary" data-annual-country-crowns="luckyBela"></div>
+                <div class="leaderboard-actions">
+                    <a href="luckybela-leaderboard.html" class="btn btn-primary">LuckyBela Top Scores</a>
+                </div>
+            </aside>
+            </div>
+        </section>
+
+        <section class="container" id="games">
+            <h2 class="section-title">Games</h2>
+            <p class="section-subtitle">
+                Classic card games and colourful new puzzles, all in one Lucky Deal family.
+            </p>
+
+            <div class="games-grid">
+                <article class="game-card">
+                    <span class="badge">Available now</span>
+                    <h3>Lucky Deal Poker</h3>
+                    <p>
+                        Arcade-style video poker with quick rounds, monthly leaderboard tension, and a risk/reward High/Low gamble feature.
+                    </p>
+                    <div class="game-shot" aria-label="Lucky Deal Poker gameplay preview">
+                        <img class="poker-card-poster" src="assets/luckydeal-screen.jpg" alt="Lucky Deal Poker Deal screen">
+                    </div>
+                    <ul class="mini-list">
+                        <li>Fast hands and smooth card flow</li>
+                        <li>Optional High/Low gamble mechanic</li>
+                        <li>Monthly leaderboard competition</li>
+                        <li>Virtual credits only - no real money gambling</li>
+                    </ul>
+                    <div class="card-actions">
+                        <a href="https://play.google.com/store/apps/details?id=com.Davlgo.BrexPoker" class="btn btn-primary" target="_blank" rel="noopener">Download on Google Play</a>
+                        <a href="leaderboard.html" class="btn btn-secondary">Poker Top Scores</a>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <span class="badge">Available now</span>
+                    <h3>LuckySeven</h3>
+                    <p>
+                        A modern mobile take on Sedmica - simple to learn, quick to play, with 1v1, 2v2, and Challenge Run modes.
+                    </p>
+                    <div class="game-shot">
+                        <img src="assets/luckyseven-challenge-run.png" alt="LuckySeven main menu with Challenge Run mode">
+                    </div>
+                    <ul class="mini-list">
+                        <li>Classic Sedmica-inspired gameplay</li>
+                        <li>1v1, 2v2, and Challenge Run modes</li>
+                        <li>Bot opponents for quick matches</li>
+                        <li>Monthly Challenge Run leaderboard chase</li>
+                        <li>Designed as a normal card game, not a gambling app</li>
+                    </ul>
+                    <div class="card-actions">
+                        <a href="https://apps.apple.com/us/app/luckyseven/id6776707599" class="btn btn-primary" target="_blank" rel="noopener">Download on App Store</a>
+                        <a href="luckyseven-leaderboard.html" class="btn btn-secondary">LuckySeven Top Scores</a>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <span class="badge">Available now</span>
+                    <h3>LuckyBela</h3>
+                    <p>
+                        A polished mobile version of Bela for focused 1v1 matches, declarations, tactical trump choices and monthly competition.
+                    </p>
+                    <div class="game-shot bela-shot">
+                        <img src="assets/luckybela-menu.png?v=20260906-2" alt="LuckyBela mobile menu with opponent difficulty, match length, Start New, Continue and Leaderboard controls">
+                    </div>
+                    <ul class="mini-list">
+                        <li>Classic 1v1 Bela with 501 and 1001 matches</li>
+                        <li>Normal and Smart opponents</li>
+                        <li>Monthly player and country leaderboards</li>
+                        <li>Designed for readable one-hand mobile play</li>
+                    </ul>
+                    <div class="card-actions">
+                        <a href="https://play.google.com/store/apps/details?id=com.luckydealgames.LuckyBela" class="btn btn-primary" target="_blank" rel="noopener">Get on Google Play</a>
+                        <a href="https://apps.apple.com/us/app/luckybela/id6819389376" class="btn btn-primary" target="_blank" rel="noopener">Get on App Store</a>
+                    </div>
+                </article>
+
+                <article class="game-card pinxora-coming" id="pinxora-coming" aria-labelledby="pinxora-coming-title">
+                    <div>
+                        <span class="badge soon">Coming Soon</span>
+                        <div class="game-brand"><img src="/assets/pinxora/pinxora-x-192.png" alt="PinXora multicolour brushstroke X icon" width="66" height="66" loading="lazy"><h3 id="pinxora-coming-title">PinXora</h3></div>
+                        <p class="pinxora-tagline">Colour. Connect. Clear.</p>
+                        <p>A colour strategy puzzle with a world to explore. Paint empty squares, connect matching colours and find your way through a growing journey of thoughtful boards.</p>
+                        <ul class="mini-list"><li>300 boards and a desert world map</li><li>Split-colour tiles, keys, locks and water bubbles</li><li>Monthly player and country leaderboards</li><li>Every board has a solution without boosters</li></ul>
+                        <div class="card-actions"><a href="/pinxora/" class="btn btn-primary">Discover PinXora</a><a href="/pinxora-leaderboard/" class="btn btn-secondary">PinXora Top Scores</a></div>
+                    </div>
+                    <a class="pinxora-coming-art" href="/pinxora/" aria-label="Explore PinXora"><img src="/assets/pinxora/chapter300-board201.png?v=blue20261127" alt="PinXora puzzle board with split-colour tiles, paired keys and locks, ice and water bubbles" width="600" height="1080" loading="lazy"></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="container" id="features">
+            <h2 class="section-title">Why Lucky Deal Games?</h2>
+            <p class="section-subtitle">
+                The goal is simple: mobile games that feel clear, satisfying, and worth returning to.
+            </p>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">FAST</div>
+                    <h3>Quick sessions</h3>
+                    <p>Play a few rounds whenever you have a minute, without heavy menus or slow setup.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">TOP</div>
+                    <h3>Monthly chase</h3>
+                    <p>Leaderboards and rewards are designed to make every day feel fresh.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">CARD</div>
+                    <h3>Card-first design</h3>
+                    <p>Clean cards, readable UI, and a table layout built for phones.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">SAFE</div>
+                    <h3>Amusement only</h3>
+                    <p>Lucky Deal Poker uses virtual credits only. No real-money gambling, betting, or cash prizes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container faq-section" id="faq">
+            <h2 class="section-title">FAQ</h2>
+            <p class="section-subtitle">Simple answers about Lucky Deal Poker, LuckySeven, LuckyBela, and how the games work.</p>
+
+            <div class="faq-grid">
+                <details>
+                    <summary>Where can I play the games?</summary>
+                    <p>Lucky Deal Poker is available on Google Play. LuckySeven is available on the App Store. LuckyBela is available on <a href="https://play.google.com/store/apps/details?id=com.luckydealgames.LuckyBela" target="_blank" rel="noopener">Google Play</a> and the <a href="https://apps.apple.com/us/app/luckybela/id6819389376" target="_blank" rel="noopener">App Store</a>.</p>
+                </details>
+
+                <details>
+                    <summary>Is this real-money gambling?</summary>
+                    <p>No. Lucky Deal Games are for amusement only. There are no cash prizes, betting, or real-money gambling.</p>
+                </details>
+
+                <details>
+                    <summary>What is the difference between the games?</summary>
+                    <p>Lucky Deal Poker is arcade-style video poker, LuckySeven is inspired by Sedmica, and LuckyBela is a tactical 1v1 version of Bela.</p>
+                </details>
+
+                <details>
+                    <summary>How do leaderboards work?</summary>
+                    <p>All three games track monthly scores, while country rankings build throughout the month. LuckyBela uses the selected match length and difficulty to keep scoring fair.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="container cta-section">
+            <div class="final-cta">
+                <h2>Ready to play one more hand?</h2>
+                <p>Play Lucky Deal Poker, LuckySeven, or LuckyBela now on Android and iPhone.</p>
+                <div class="download-grid">
+                    <div class="download-game" aria-label="Lucky Deal Poker"><a href="https://play.google.com/store/apps/details?id=com.Davlgo.BrexPoker" class="btn btn-secondary" target="_blank" rel="noopener">Get Poker on Google Play</a></div>
+                    <div class="download-game download-game-bela" aria-label="LuckyBela"><a href="https://apps.apple.com/us/app/luckybela/id6819389376" class="btn btn-secondary" target="_blank" rel="noopener">Get LuckyBela on App Store</a>
+<a href="https://play.google.com/store/apps/details?id=com.luckydealgames.LuckyBela" class="btn btn-secondary" target="_blank" rel="noopener">Get LuckyBela on Google Play</a></div>
+                    <div class="download-game" aria-label="LuckySeven"><a href="https://apps.apple.com/us/app/luckyseven/id6776707599" class="btn btn-secondary" target="_blank" rel="noopener">Get LuckySeven on App Store</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="support.html">Support</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="lucky-seven-privacy-policy.html">LuckySeven Privacy Policy</a>
+                <a href="luckybela-privacy-policy.html">LuckyBela Privacy Policy</a>
+                <a href="delete-data.html">Data Deletion</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">EULA</a>
+            </div>
+
+            <p class="copy">
+                &copy; 2026 Lucky Deal Games. Developed by Brex.<br>
+                Lucky Deal Poker is for amusement purposes only. No real money gambling.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        (async function () {
+            const targets = document.querySelectorAll("[data-annual-country-crowns]");
+            if (!targets.length) return;
+            const madridYear = new Intl.DateTimeFormat("en", { timeZone: "Europe/Madrid", year: "numeric" }).format(new Date());
+            const flag = (code) => code === "ROW" ? "🌍" : /^[A-Z]{2}$/.test(code) ? String.fromCodePoint(...code.split("").map((letter) => letter.charCodeAt(0) + 127397)) : "🌍";
+            const countryName = (code) => code === "ROW" ? "Rest of the World" : new Intl.DisplayNames(["en"], { type: "region" }).of(code) || code;
+            const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[character]));
+            const archive = {
+                "202610": { luckyBela: { countryCode: "HR", score: 144556 } },
+                "202608": { poker: { countryCode: "ES" }, luckySeven: { countryCode: "SE" } },
+                "202609": { poker: { countryCode: "ES" }, luckySeven: { countryCode: "CA" }, luckyBela: { countryCode: "HR" } }
+            };
+
+            // Prefer the uploaded archive, but keep the agreed August-to-date crowns visible
+            // if the JSON file was not uploaded alongside index.html.
+            try { Object.assign(archive, await LuckyDealChampionArchive.loadCountries()); }
+            catch (error) { /* Retain the confirmed embedded archive. */ }
+
+            targets.forEach((target) => {
+                    const game = target.dataset.annualCountryCrowns;
+                    const crowns = new Map();
+                    Object.entries(archive || {}).forEach(([monthId, games]) => {
+                        if (!monthId.startsWith(madridYear) || !games || !games[game]) return;
+                        const entry = games[game];
+                        const winners = Array.isArray(entry.winners) ? entry.winners : [entry];
+                        winners.forEach((winner) => {
+                            const code = String(winner.countryCode || "").toUpperCase();
+                            if (code) crowns.set(code, (crowns.get(code) || 0) + 1);
+                        });
+                    });
+                    const rows = Array.from(crowns.entries()).sort((a, b) => b[1] - a[1] || countryName(a[0]).localeCompare(countryName(b[0])));
+                    target.innerHTML = rows.length
+                        ? `<div class="index-crown-rows">${rows.map(([code, count]) => `<div class="index-crown-row"><span class="index-crown-country"><span aria-hidden="true">${flag(code)}</span><span>${escapeHtml(countryName(code))}</span></span><span class="index-crown-count">👑 ${count}</span></div>`).join("")}</div>`
+                        : '<div class="index-crowns-empty">No crowns yet</div>';
+            });
+        }());
+    </script>
+    <script>
+        (function () {
+            const firebaseProjectId = "luckydeal-96288";
+            const firebaseApiKey = "AIzaSyBbfC5NAoqV4xxJQEjJfZG8dTLpccOn0Nk";
+            const luckySevenDatabaseUrl = "https://luckyseven-f6813-default-rtdb.europe-west1.firebasedatabase.app";
+            const luckyBelaDatabaseUrl = "https://luckybela-ebea7-default-rtdb.europe-west1.firebasedatabase.app";
+            const leaderboardLimit = 20;
+            const countryCodes = [
+                "HR", "BA", "SI", "RS", "ME", "MK", "AT", "DE", "CH", "IT", "FR", "ES", "PT",
+                "UK", "GB", "IE", "NL", "BE", "LU", "DK", "SE", "NO", "FI", "IS", "PL", "CZ", "SK",
+                "HU", "RO", "BG", "GR", "AL", "XK", "US", "CA", "AU", "NZ", "BR", "AR", "CL",
+                "MX", "TR", "UA", "ROW"
+            ];
+
+            const previewList = document.getElementById("leaderboardPreviewList");
+            const challengePreviewList = document.getElementById("challengePreviewList");
+            const belaPreviewList = document.getElementById("belaPreviewList");
+            const fullList = document.getElementById("leaderboardFullList");
+            const countriesList = document.getElementById("countriesList");
+            const dailyIdLabel = document.getElementById("leaderboardDailyId");
+            const challengeDailyIdLabel = document.getElementById("challengeDailyId");
+            const belaWeeklyIdLabel = document.getElementById("belaWeeklyId");
+            const updatedLabel = document.getElementById("leaderboardUpdated");
+            const previewMeta = document.getElementById("leaderboardPreviewMeta");
+            const challengePreviewMeta = document.getElementById("challengePreviewMeta");
+            const belaPreviewMeta = document.getElementById("belaPreviewMeta");
+
+            function getMadridDailyId() {
+                const parts = new Intl.DateTimeFormat("en-US", {
+                    timeZone: "Europe/Madrid",
+                    year: "numeric",
+                    month: "2-digit",
+                    day: "2-digit"
+                }).formatToParts(new Date());
+
+                const map = {};
+                parts.forEach((part) => {
+                    map[part.type] = part.value;
+                });
+
+                return `${map.year}${map.month}${map.day}`;
+            }
+
+            function getMadridWeeklyId() {
+                const dailyId = getMadridDailyId();
+                const madridNoon = new Date(Date.UTC(Number(dailyId.slice(0, 4)), Number(dailyId.slice(4, 6)) - 1, Number(dailyId.slice(6, 8)), 12));
+                const daysSinceMonday = (madridNoon.getUTCDay() + 6) % 7;
+                const monday = new Date(madridNoon.getTime() - daysSinceMonday * 86400000);
+                return monday.toISOString().slice(0, 10).replaceAll("-", "");
+            }
+
+            function getLuckySevenWeeklyId() {
+                const dailyId = getMadridDailyId();
+                const date = new Date(Date.UTC(Number(dailyId.slice(0, 4)), Number(dailyId.slice(4, 6)) - 1, Number(dailyId.slice(6, 8))));
+                const dayNumber = date.getUTCDay() || 7;
+                date.setUTCDate(date.getUTCDate() + 4 - dayNumber);
+                const isoYear = date.getUTCFullYear();
+                const yearStart = new Date(Date.UTC(isoYear, 0, 1));
+                const week = Math.ceil((((date - yearStart) / 86400000) + 1) / 7);
+                return `${isoYear}W${String(week).padStart(2, "0")}`;
+            }
+
+            function getCurrentMadridWeekDailyIds() {
+                const todayId = getMadridDailyId();
+                const today = new Date(Date.UTC(Number(todayId.slice(0, 4)), Number(todayId.slice(4, 6)) - 1, Number(todayId.slice(6, 8)), 12));
+                const daysSinceMonday = (today.getUTCDay() + 6) % 7;
+                const monday = new Date(today.getTime() - daysSinceMonday * 86400000);
+                const ids = [];
+
+                for (let offset = 0; offset < 7; offset++) {
+                    const date = new Date(monday.getTime() + offset * 86400000);
+                    const id = date.toISOString().slice(0, 10).replaceAll("-", "");
+                    if (id > todayId) break;
+                    ids.push(id);
+                }
+
+                return ids;
+            }
+
+            function getMadridMonthlyId() {
+                const parts = new Intl.DateTimeFormat("en-US", {
+                    timeZone: "Europe/Madrid", year: "numeric", month: "2-digit"
+                }).formatToParts(new Date());
+                const map = {};
+                parts.forEach((part) => { map[part.type] = part.value; });
+                return `${map.year}${map.month}`;
+            }
+
+
+            function getMadridDisplayDate() {
+                const parts = new Intl.DateTimeFormat("en-GB", {
+                    timeZone: "Europe/Madrid",
+                    day: "2-digit",
+                    month: "short",
+                    year: "numeric"
+                }).formatToParts(new Date());
+
+                const map = {};
+                parts.forEach((part) => {
+                    map[part.type] = part.value;
+                });
+
+                return `${map.day}/${map.month}/${map.year}`;
+            }
+
+            function getMadridDisplayMonth() {
+                return new Intl.DateTimeFormat("en-GB", {
+                    timeZone: "Europe/Madrid",
+                    month: "short",
+                    year: "numeric"
+                }).format(new Date());
+            }
+
+            function readFirestoreValue(value) {
+                if (!value) return "";
+                if (Object.prototype.hasOwnProperty.call(value, "stringValue")) return value.stringValue;
+                if (Object.prototype.hasOwnProperty.call(value, "integerValue")) return Number(value.integerValue);
+                if (Object.prototype.hasOwnProperty.call(value, "doubleValue")) return Number(value.doubleValue);
+                if (Object.prototype.hasOwnProperty.call(value, "timestampValue")) return value.timestampValue;
+                if (Object.prototype.hasOwnProperty.call(value, "booleanValue")) return value.booleanValue;
+                return "";
+            }
+
+            function normalizeEntry(document, index) {
+                const fields = document.fields || {};
+                const nameParts = (document.name || "").split("/");
+                const fallbackId = nameParts[nameParts.length - 1] || `player-${index + 1}`;
+
+                return {
+                    playerId: readFirestoreValue(fields.playerId) || fallbackId,
+                    nickname: String(readFirestoreValue(fields.nickname) || "PLAYER").slice(0, 12),
+                    score: Number(readFirestoreValue(fields.score) || 0),
+                    countryCode: normalizeCountryCode(readFirestoreValue(fields.countryCode)),
+                    updatedAt: readFirestoreValue(fields.updatedAt)
+                };
+            }
+
+            function escapeHtml(text) {
+                return String(text).replace(/[&<>"']/g, (char) => ({
+                    "&": "&amp;",
+                    "<": "&lt;",
+                    ">": "&gt;",
+                    '"': "&quot;",
+                    "'": "&#39;"
+                }[char]));
+            }
+
+            function normalizeCountryCode(code) {
+                const normalized = String(code || "").toUpperCase();
+                if (normalized === "ROW") return "ROW";
+                if (normalized === "UK") return "GB";
+                return normalized.slice(0, 2);
+            }
+
+            function countryFlag(code) {
+                const normalized = normalizeCountryCode(code);
+                if (normalized === "ROW") return "🌍";
+                const flagCode = normalized === "UK" ? "GB" : normalized;
+                if (!/^[A-Z]{2}$/.test(flagCode)) return "";
+                const base = 127397;
+                return String.fromCodePoint(flagCode.charCodeAt(0) + base, flagCode.charCodeAt(1) + base);
+            }
+
+
+            function renderLeaderboard(target, entries, limit) {
+                if (!target) return;
+
+                const visibleEntries = entries.slice(0, limit);
+                if (visibleEntries.length === 0) {
+                    target.innerHTML = '<li class="leaderboard-empty">No scores yet today.</li>';
+                    return;
+                }
+
+                target.innerHTML = visibleEntries.map((entry, index) => {
+                    const rank = index + 1;
+                    const rewardClass = rank <= 10 ? " reward-zone" : "";
+                    const rewardText = rank <= 10 ? ' <span class="reward-note">Reward</span>' : "";
+                    const flag = countryFlag(entry.countryCode);
+                    const flagText = flag || "--";
+
+                    return `
+                        <li class="leaderboard-row${rewardClass}">
+                            <span class="leaderboard-rank">${rank}</span>
+                            <span class="leaderboard-player">
+                                <span class="leaderboard-flag">${flagText}</span>
+                                <span class="leaderboard-name">${escapeHtml(entry.nickname)}</span>
+                            </span>
+                            <span class="leaderboard-score">${entry.score.toLocaleString("en-US")}${rewardText}</span>
+                        </li>
+                    `;
+                }).join("");
+            }
+
+            function renderCountries(entries) {
+                if (!countriesList) return;
+
+                const counts = new Map();
+                entries.forEach((entry) => {
+                    if (!entry.countryCode) return;
+                    counts.set(entry.countryCode, (counts.get(entry.countryCode) || 0) + entry.score);
+                });
+
+                const countries = Array.from(counts.entries())
+                    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+                    .slice(0, 3);
+
+                if (countries.length === 0) {
+                    countriesList.innerHTML = '<li class="leaderboard-empty">No country data yet.</li>';
+                    return;
+                }
+
+                countriesList.innerHTML = countries.map(([code, count], index) => `
+                    <li class="country-row">
+                        <span class="country-name">${index + 1}. ${countryFlag(code)} ${escapeHtml(code)}</span>
+                        <span class="country-count">${count.toLocaleString("en-US")} credits</span>
+                    </li>
+                `).join("");
+            }
+
+            function normalizeLuckySevenEntries(raw, type) {
+                return Object.entries(raw || {})
+                    .map(([id, value]) => {
+                        const entry = value || {};
+                        const name = type === "teams"
+                            ? entry.teamName || entry.name || id
+                            : entry.nick || entry.nickname || entry.name || "PLAYER";
+
+                        return {
+                            id,
+                            nickname: String(name).slice(0, 18),
+                            score: Number(entry.score || entry.wins || 0),
+                            updatedAt: Number(entry.updatedAt || 0),
+                            countryCode: normalizeCountryCode(entry.country || entry.countryCode),
+                            type
+                        };
+                    })
+                    .filter((entry) => entry.score > 0);
+            }
+
+            async function fetchLuckySevenBoardEntries(period, periodId, type) {
+                const limit = type === "run" ? 20 : 10;
+                const url = new URL(`${luckySevenDatabaseUrl}/leaderboards/${period}/${periodId}/${type}.json`);
+                url.searchParams.set("orderBy", '"score"');
+                url.searchParams.set("limitToLast", String(limit));
+
+                const response = await fetch(url.toString(), { cache: "no-store" });
+                if (!response.ok) throw new Error(`LuckySeven RTDB read failed: ${response.status}`);
+
+                return normalizeLuckySevenEntries(await response.json(), type);
+            }
+
+            async function fetchLuckySevenEntries(weeklyId, type) {
+                const dailyIds = getCurrentMadridWeekDailyIds();
+                const groups = await Promise.all([
+                    fetchLuckySevenBoardEntries("weekly", weeklyId, type),
+                    ...dailyIds.map((dailyId) => fetchLuckySevenBoardEntries("daily", dailyId, type))
+                ]);
+                const bestById = new Map();
+
+                groups.flat().forEach((entry) => {
+                    const existing = bestById.get(entry.id);
+                    if (!existing || entry.score > existing.score ||
+                        (entry.score === existing.score && entry.updatedAt > existing.updatedAt)) {
+                        bestById.set(entry.id, entry);
+                    }
+                });
+
+                return Array.from(bestById.values());
+            }
+
+            function renderChallengePreview(entries) {
+                if (!challengePreviewList) return;
+
+                const visibleEntries = entries
+                    .sort((a, b) => b.score - a.score || b.updatedAt - a.updatedAt || a.nickname.localeCompare(b.nickname))
+                    .slice(0, 3);
+
+                if (visibleEntries.length === 0) {
+                    challengePreviewList.innerHTML = '<li class="leaderboard-empty">No Challenge scores yet this month.</li>';
+                    return;
+                }
+
+                challengePreviewList.innerHTML = visibleEntries.map((entry, index) => {
+                    const rank = index + 1;
+                    const rewardClass = rank <= 3 ? " reward-zone" : "";
+                    const flag = countryFlag(entry.countryCode);
+
+                    return `
+                        <li class="leaderboard-row${rewardClass}">
+                            <span class="leaderboard-rank">${rank}</span>
+                            <span class="leaderboard-player">
+                                <span class="leaderboard-flag">${flag || "--"}</span>
+                                <span class="leaderboard-name">${escapeHtml(entry.nickname)}</span>
+                            </span>
+                            <span class="leaderboard-score">${entry.score.toLocaleString("en-US")}</span>
+                        </li>
+                    `;
+                }).join("");
+            }
+
+            function renderCountryPreview(target, entries) {
+                if (!target) return;
+
+                const totals = new Map();
+                entries.forEach((entry) => {
+                    const code = normalizeCountryCode(entry.countryCode || entry.country);
+                    const score = Number(entry.score || 0);
+                    if (!code || !Number.isFinite(score) || score <= 0) return;
+                    totals.set(code, (totals.get(code) || 0) + score);
+                });
+
+                const visibleEntries = Array.from(totals, ([countryCode, score]) => ({ countryCode, score }))
+                    .sort((a, b) => b.score - a.score || a.countryCode.localeCompare(b.countryCode))
+                    .slice(0, 3);
+
+                const rankedRows = visibleEntries.map((entry, index) => `
+                    <li class="leaderboard-row reward-zone${index === 0 ? " country-champion" : ""}">
+                        <span class="leaderboard-rank">${index + 1}</span>
+                        <span class="leaderboard-player">
+                            <span class="leaderboard-flag">${countryFlag(entry.countryCode) || "--"}</span>
+                            <span class="leaderboard-name">${escapeHtml(entry.countryCode)}</span>
+                        </span>
+                        <span class="leaderboard-score">${entry.score.toLocaleString("en-US")}</span>
+                    </li>
+                `);
+
+                const openRows = Array.from({ length: 3 - visibleEntries.length }, (_, offset) => {
+                    const rank = visibleEntries.length + offset + 1;
+                    return `
+                        <li class="leaderboard-row country-placeholder">
+                            <span class="leaderboard-rank">${rank}</span>
+                            <span class="leaderboard-player">
+                                <span class="leaderboard-flag" aria-hidden="true">◇</span>
+                                <span class="leaderboard-name">Your country could be next</span>
+                            </span>
+                            <span class="leaderboard-score">—</span>
+                        </li>
+                    `;
+                });
+
+                target.innerHTML = [...rankedRows, ...openRows].join("");
+            }
+
+            async function loadLuckySevenPreview() {
+                const monthlyId = getMadridMonthlyId();
+                if (challengeDailyIdLabel) challengeDailyIdLabel.textContent = getMadridDisplayMonth();
+
+                try {
+                    const countries = await Promise.all(countryCodes.map(async (country) => {
+                        try {
+                            const scores = await Promise.all(["solo", "teams", "run"].map(async (type) => {
+                                const response = await fetch(
+                                    `${luckySevenDatabaseUrl}/leaderboards/monthly/${monthlyId}/countries/${country}/${type}.json`,
+                                    { cache: "no-store" }
+                                );
+                                if (!response.ok) throw new Error(`LuckySeven monthly country read failed: ${response.status}`);
+                                return Object.values(await response.json() || {}).reduce(
+                                    (total, entry) => total + Number((entry || {}).score || 0), 0
+                                );
+                            }));
+                            return { countryCode: country, score: scores.reduce((total, score) => total + score, 0) };
+                        } catch (error) {
+                            return { countryCode: country, score: 0 };
+                        }
+                    }));
+
+                    renderCountryPreview(challengePreviewList, countries);
+                    if (challengePreviewMeta) {
+                        challengePreviewMeta.textContent = countries.some((entry) => entry.score > 0)
+                            ? "Top 3 countries this month. Open Top Scores for Solo, Teams and Challenge."
+                            : "No LuckySeven country scores yet this month.";
+                    }
+                } catch (error) {
+                    if (challengePreviewList) challengePreviewList.innerHTML = '<li class="leaderboard-error">Country scores are temporarily unavailable.</li>';
+                    if (challengePreviewMeta) challengePreviewMeta.textContent = "Please check back soon.";
+                }
+            }
+
+            function normalizeLuckyBelaEntries(raw) {
+                return Object.entries(raw || {})
+                    .map(([id, value]) => {
+                        const entry = value || {};
+                        return {
+                            id,
+                            nickname: String(entry.name || entry.nickname || "PLAYER").slice(0, 18),
+                            score: Number(entry.score || 0),
+                            updatedAt: Number(entry.updatedAt || entry.createdAt || 0),
+                            countryCode: normalizeCountryCode(entry.country || entry.countryCode)
+                        };
+                    })
+                    .filter((entry) => Number.isFinite(entry.score) && entry.score > 0)
+                    .sort((a, b) => b.score - a.score || b.updatedAt - a.updatedAt || a.nickname.localeCompare(b.nickname));
+            }
+
+            async function loadLuckyBelaPreview() {
+                const monthlyId = getMadridMonthlyId();
+                if (belaWeeklyIdLabel) belaWeeklyIdLabel.textContent = getMadridDisplayMonth();
+
+                try {
+                    const countries = await Promise.all(countryCodes.map(async (country) => {
+                        try {
+                        const categoryScores = await Promise.all(["bela", "bela3", "bela2v2"].map(async (category) => {
+                                const response = await fetch(
+                                    `${luckyBelaDatabaseUrl}/leaderboards/monthly/${monthlyId}/countries/${country}/${category}.json`,
+                                    { cache: "no-store" }
+                                );
+                                if (!response.ok) return 0;
+                                return Object.values(await response.json() || {}).reduce(
+                                    (total, entry) => total + Number((entry || {}).score || 0), 0
+                                );
+                            }));
+                            const score = categoryScores.reduce((total, value) => total + value, 0);
+                            return { countryCode: country, score };
+                        } catch (error) {
+                            return { countryCode: country, score: 0 };
+                        }
+                    }));
+
+                    renderCountryPreview(belaPreviewList, countries);
+                    if (belaPreviewMeta) {
+                        belaPreviewMeta.textContent = countries.some((entry) => entry.score > 0)
+                            ? "Top 3 countries this month. Open Top Scores for every LuckyBela mode."
+                            : "No LuckyBela country scores yet this month.";
+                    }
+                } catch (error) {
+                    if (belaPreviewList) belaPreviewList.innerHTML = '<li class="leaderboard-error">Country scores are temporarily unavailable.</li>';
+                    if (belaPreviewMeta) belaPreviewMeta.textContent = "Please check back soon.";
+                }
+            }
+
+            async function loadLeaderboard() {
+                const monthlyId = getMadridMonthlyId();
+                if (dailyIdLabel) dailyIdLabel.textContent = getMadridDisplayMonth();
+
+                try {
+                    const countryUrl = new URL(`https://firestore.googleapis.com/v1/projects/${firebaseProjectId}/databases/(default)/documents/countryMonthlyTotals/${monthlyId}/countries`);
+                    countryUrl.searchParams.set("key", firebaseApiKey);
+                    countryUrl.searchParams.set("pageSize", "100");
+                    const countryResponse = await fetch(countryUrl.toString(), { cache: "no-store" });
+                    if (!countryResponse.ok) throw new Error(`Poker monthly country read failed: ${countryResponse.status}`);
+                    const countryData = await countryResponse.json();
+                    const countries = (countryData.documents || []).map((document) => ({
+                        countryCode: readFirestoreValue((document.fields || {}).countryCode),
+                        score: Number(readFirestoreValue((document.fields || {}).totalScore) || 0)
+                    }));
+                    renderCountryPreview(previewList, countries);
+                    if (previewMeta) {
+                        previewMeta.textContent = countries.some((entry) => entry.score > 0)
+                            ? "Top 3 countries this month. Open Top Scores for the full rankings."
+                            : "No Poker country scores yet this month.";
+                    }
+                } catch (error) {
+                    const message = '<li class="leaderboard-error">Country scores are temporarily unavailable.</li>';
+                    if (previewList) previewList.innerHTML = message;
+                    if (previewMeta) previewMeta.textContent = "Please check back soon.";
+                }
+            }
+
+            loadLeaderboard();
+            loadLuckySevenPreview();
+            loadLuckyBelaPreview();
+        }());
+    </script>
+</body>
+</html>
+
