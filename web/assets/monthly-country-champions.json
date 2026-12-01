@@ -1,0 +1,98 @@
+{
+  "202608": {
+    "poker": {
+      "winners": [
+        {
+          "countryCode": "ES",
+          "score": 2469
+        }
+      ]
+    },
+    "luckySeven": {
+      "winners": [
+        {
+          "countryCode": "SE",
+          "score": 1145
+        }
+      ]
+    }
+  },
+  "202609": {
+    "poker": {
+      "winners": [
+        {
+          "countryCode": "ES",
+          "score": 2848
+        }
+      ]
+    },
+    "luckySeven": {
+      "winners": [
+        {
+          "countryCode": "CA",
+          "score": 660
+        }
+      ]
+    },
+    "luckyBela": {
+      "winners": [
+        {
+          "countryCode": "HR",
+          "score": 3241
+        }
+      ]
+    }
+  },
+  "202610": {
+    "luckyBela": {
+      "winners": [
+        {
+          "countryCode": "HR",
+          "score": 144556
+        }
+      ]
+    },
+    "luckySeven": {
+      "winners": [
+        {
+          "countryCode": "FR",
+          "score": 1130
+        }
+      ]
+    },
+    "poker": {
+      "winners": [
+        {
+          "countryCode": "BA",
+          "score": 1020
+        }
+      ]
+    }
+  },
+  "202611": {
+    "luckyBela": {
+      "winners": [
+        {
+          "countryCode": "HR",
+          "score": 33279
+        }
+      ]
+    },
+    "luckySeven": {
+      "winners": [
+        {
+          "countryCode": "FR",
+          "score": 208
+        }
+      ]
+    },
+    "poker": {
+      "winners": [
+        {
+          "countryCode": "IT",
+          "score": 340
+        }
+      ]
+    }
+  }
+}
