@@ -1,0 +1,9 @@
+{
+  "luckyBela": { "file": "luckybela-champions.json", "firstMonth": "202609", "kind": "bela" },
+  "luckySeven": {
+    "file": "luckyseven-champions.json", "firstMonth": "202608", "kind": "seven",
+    "databaseUrl": "https://luckyseven-f6813-default-rtdb.europe-west1.firebasedatabase.app",
+    "countries": ["HR","BA","RS","SI","ME","MK","ES","FR","DE","AT","BG","RO","CH","IT","UK","GB","IE","US","CA","AU","NL","BE","PT","FI","SE","ROW"]
+  },
+  "poker": { "file": "luckypoker-champions.json", "firstMonth": "202608", "kind": "poker", "projectId": "luckydeal-96288" }
+}

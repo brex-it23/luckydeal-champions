@@ -1,0 +1,8 @@
+{
+  "name": "luckydeal-champions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only Firebase/Firestore collector and permanent champions archive for all three Lucky Deal games",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test/*.test.cjs", "archive": "node scripts/archive-suite.cjs" }
+}

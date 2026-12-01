@@ -1,0 +1,6 @@
+{
+  "databaseUrl": "https://luckybela-ebea7-default-rtdb.europe-west1.firebasedatabase.app",
+  "firstMonth": "202609",
+  "timeZone": "Europe/Madrid",
+  "countries": ["HR","BA","SI","RS","ME","MK","AT","DE","CH","IT","FR","ES","PT","GB","IE","NL","BE","LU","DK","SE","NO","FI","IS","PL","CZ","SK","HU","RO","BG","GR","AL","XK","US","CA","AU","NZ","BR","AR","CL","MX","TR","UA","ROW"]
+}
